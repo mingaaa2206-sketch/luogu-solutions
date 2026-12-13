@@ -33,3 +33,10 @@ char dfs(int l,int r)
     return type;
 }
 int main()
+{
+    int n;
+    cin>>n>>s;
+    int len=s.size();
+    dfs(0,len-1);
+    return 0;
+}
